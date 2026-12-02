@@ -1,0 +1,16 @@
+File,Column,Meaning
+blood_stock.csv,blood_group,Blood group identifier
+blood_stock.csv,opening_stock,Units available at the start of the sample period
+blood_stock.csv,reorder_level,Minimum stock threshold used for alerts
+donations.csv,donation_id,Unique donation batch ID
+donations.csv,donor_id,Sample donor identifier
+donations.csv,blood_group,Blood group donated
+donations.csv,donation_date,Date of donation
+donations.csv,units,Number of units in the donation batch
+donations.csv,expiry_date,Sample expiry date for the batch
+donations.csv,screening_status,Approved donations count toward stock; Pending do not
+distribution.csv,issue_id,Unique distribution/issue ID
+distribution.csv,hospital,Hospital receiving the blood
+distribution.csv,blood_group,Blood group issued
+distribution.csv,issue_date,Date blood was issued
+distribution.csv,units_issued,Number of units issued

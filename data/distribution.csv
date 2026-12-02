@@ -1,0 +1,11 @@
+issue_id,hospital,blood_group,issue_date,units_issued
+I001,City General Hospital,A+,05-11-2026,8
+I002,LifeCare Hospital,A-,07-11-2026,3
+I003,City General Hospital,B+,09-11-2026,7
+I004,Hope Hospital,B-,11-11-2026,3
+I005,LifeCare Hospital,AB+,13-11-2026,8
+I006,Hope Hospital,AB-,15-11-2026,2
+I007,City General Hospital,O+,17-11-2026,12
+I008,LifeCare Hospital,O-,19-11-2026,4
+I009,Hope Hospital,A+,22-11-2026,5
+I010,City General Hospital,B+,24-11-2026,4

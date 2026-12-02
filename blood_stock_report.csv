@@ -1,0 +1,9 @@
+blood_group,opening_stock,reorder_level,total_donated,total_issued,calculated_stock,expired_units,available_stock,Status
+A+,A+,0.0,9,13,-4,0,0,Low Stock
+A-,8,5.0,5,3,10,0,10,Sufficient
+AB+,10,10.0,6,8,8,0,8,Low Stock
+AB-,4,3.0,2,2,4,0,4,Sufficient
+B+,15,10.0,9,11,13,0,13,Sufficient
+B-,6,5.0,4,3,7,0,7,Sufficient
+O+,25,15.0,8,12,21,0,21,Sufficient
+O-,7,5.0,3,4,6,0,6,Sufficient
